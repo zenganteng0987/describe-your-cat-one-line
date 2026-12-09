@@ -7,9 +7,9 @@
 One line that describes one cat — looks, behaviour and crime — specific
 enough that no other cat could wear it.
 
-`main.ts` writes the line to `/output/entry.txt`. Six candidate lines were
+`main.ts` writes the line to `/output/entry.txt`. Candidate lines were
 scored against the judge's criteria in `CANDIDATES.md`; the winner is Pepper,
-black except one white toe, who drowns a left sock in her water bowl nightly,
-guards it until it is fished out, then sleeps on it wet.
+black except one white toe, who drags only a left sock to her water bowl
+nightly, guards it until it is fished out, then sleeps on the wet evidence.
 
 Run: `node main.ts`
